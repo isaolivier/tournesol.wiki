@@ -1,4 +1,4 @@
-US1 : Paramétrer mon entreprise :
+## US1 : Paramétrer mon entreprise :
 Mon entreprise se définit par :
 - Un nom ou raison sociale
 - Un numero siret 
