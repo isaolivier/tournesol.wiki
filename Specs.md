@@ -1,32 +1,32 @@
 US1 : Paramétrer mon entreprise :
 Mon entreprise se définit par :
-Un nom ou raison sociale
-Un numero siret 
-Un logo
-Des horaires d’ouverture 
+- Un nom ou raison sociale
+- Un numero siret 
+- Un logo
+- Des horaires d’ouverture 
  
 US2 : CRUD client
-Un client est défini par les propriétés suivantes :
-Un nom
-Un numéro de téléphone fixe
-Un numéro de téléphone portable
-Une adresse mail
-Une note de 1 à 5
+- Un client est défini par les propriétés suivantes :
+- Un nom
+- Un numéro de téléphone fixe
+- Un numéro de téléphone portable
+- Une adresse mail
+- Une note de 1 à 5
  
 US3: CRUD appareil
 Un client possède un ou plusieurs appareils, dont les propriétés sont les suivantes :
-Une adresse
-Marque
-Numéro de série
-Date d’installation
-Date de mise en service
+- Une adresse
+- Marque
+- Numéro de série
+- Date d’installation
+- Date de mise en service
  
 US4: Entretenir un appareil
-Un appareil est entretenu chaque année, avant ou après une période de chauffe, pour chaque entretien on note :
-La date et l’heure (à pré remplir grâce au rendez-vous)
-La ou les personnes présentes
-Commentaires 
-Résultat du test fumée
+- Un appareil est entretenu chaque année, avant ou après une période de chauffe, pour chaque entretien on note :
+- La date et l’heure (à pré remplir grâce au rendez-vous)
+- La ou les personnes présentes
+- Commentaires 
+- Résultat du test fumée
  
 US5 : Proposer un rendez-vous client
 Un client m’appelle et souhaite faire entretenir son appareil. Je retrouve le client dans l’application grâce à son nom ou son numéro de téléphone et je souhaite lui proposer un rendez-vous. 
