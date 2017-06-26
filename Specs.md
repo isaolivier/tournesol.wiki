@@ -30,9 +30,12 @@ US4: Entretenir un appareil
 - Résultat du test fumée
  
 US5 : Proposer un rendez-vous client
-Un client m’appelle et souhaite faire entretenir son appareil. Je retrouve le client dans l’application grâce à son nom ou son numéro de téléphone et je souhaite lui proposer un rendez-vous. 
+Un client m’appelle et souhaite faire entretenir son appareil. 
+Je retrouve le client dans l’application grâce à son nom ou son numéro de téléphone et je souhaite lui proposer un rendez-vous. 
+
 Lorsqu’un autre client a déjà un rendez-vous dans un rayon de n kilomètres, l’application m’affiche en priorité les créneaux adjacents
-=> chaque créneau indiquera la distance et le temps de parcours entre les 2 clients
+=> chaque créneau indiquera la distance et le temps de parcours entre les 2 clients.
+
 Lorsqu’aucun rendez-vous n’est déjà présent dans le secteur, l’application me propose les premiers créneaux disponibles à partir du lendemain, selon les horaires d’ouverture définies
  
 US6: Organiser une tournée
