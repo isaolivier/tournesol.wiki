@@ -10,12 +10,13 @@ US2 : CRUD client
 - Un nom
 - Un numéro de téléphone fixe
 - Un numéro de téléphone portable
+- Une adresse
 - Une adresse mail
 - Une note de 1 à 5
  
 US3: CRUD appareil
 Un client possède un ou plusieurs appareils, dont les propriétés sont les suivantes :
-- Une adresse
+- Une adresse (si celle-ci n'est pas définie, c'est celle du client qui est utilisée)
 - Marque
 - Numéro de série
 - Date d’installation
