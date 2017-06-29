@@ -6,8 +6,14 @@ Les liens :
 
 Démarrage de l'application avec springboot.
 
-Au premier accès à la console, un login mot de passe est demandé : user / [mot de passe affiché dans la console]  
+## Consulter les données de la base en mémoire
+
 Accès à la console h2 : http://localhost:8080/h2-console/  
+
+Au premier accès à la console, un login mot de passe est demandé : user / [mot de passe affiché dans la console]  
+
 Url de la base : jdbc:h2:mem:testdb  
 Login : sa  
 Password :  
+
+Les données contenues dans cette base sont issues du fichier tournesol-back/src/main/resources/import.sql
