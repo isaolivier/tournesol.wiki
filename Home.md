@@ -1,7 +1,7 @@
 Welcome to the tournesol wiki!
 
 Les liens :
- - Maquettes : 
+ - Maquettes :  
 https://mockflow.com/app/#Wireframe  
 https://ninjamock.com/s/Z1V74  
 
