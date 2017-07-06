@@ -1,7 +1,10 @@
 Welcome to the tournesol wiki!
 
 Les liens :
- - Maquettes : https://mockflow.com/app/#Wireframe
+ - Maquettes : 
+https://mockflow.com/app/#Wireframe  
+https://ninjamock.com/s/Z1V74  
+
  - Build Travis : https://travis-ci.org/isaolivier/tournesol
 
 Démarrage de l'application avec springboot.
