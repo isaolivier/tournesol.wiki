@@ -20,3 +20,7 @@ Login : sa
 Password :  
 
 Les données contenues dans cette base sont issues du fichier tournesol-back/src/main/resources/import.sql
+
+## Consulter swagger
+
+http://localhost:8081/swagger-ui.html
