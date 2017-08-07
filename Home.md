@@ -11,7 +11,7 @@ Démarrage de l'application avec springboot.
 
 ## Consulter les données de la base en mémoire
 
-Accès à la console h2 : http://localhost:8080/h2-console/  
+Accès à la console h2 : http://localhost:8081/h2-console/  
 
 Au premier accès à la console, un login mot de passe est demandé : user / [mot de passe affiché dans la console]  
 
